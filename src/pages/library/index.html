@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/aurora.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora - Học mọi lúc mọi nơi</title>
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+
+<body>
+    <div id="app">
+        <div class="pop-up" id="reading-menu">
+            <span id="close-reading-menu" class="material-symbols-outlined close"
+                style="color: black; :hover {color: black;}">
+                close
+            </span>
+            <div>
+                <div id="paragraph-holder"></div>
+            </div>
+        </div>
+        <div id="content">
+            <h3 style="text-align: center;">Sách giáo khoa Tiếng Anh 9 - Global Success</h3>
+
+            <div id="grade-nine">
+            </div>
+            <br>
+
+            <div id="alert">
+                Đã thêm 10 từ của Unit 5 vào bộ thẻ.
+            </div>
+            <div id="selection">
+                <span class="material-symbols-outlined" id="speaker">brand_awareness</span>
+                <div id="selection-text"></div>
+            </div>
+        </div>
+        <div class="navigation">
+            <a href="../home/" title="Menu chính">
+                <span class="material-symbols-outlined">
+                    home
+                </span>
+            </a>
+            <a title="Xem thêm các bài đọc và các từ vựng">
+                <span class="material-symbols-outlined" style="color: #213547;">
+                    local_library
+                </span>
+            </a>
+            <a href="../profile/" title="Quản lý tài khoản">
+                <span class="material-symbols-outlined">
+                    person
+                </span>
+            </a>
+        </div>
+    </div>
+    <script type="module" src="./library.js"></script>
+    <script type="module" src="../auth.js"></script>
+</body>
+
+</html>
